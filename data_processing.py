@@ -8,8 +8,8 @@ def sort_dataframe(data: pd.DataFrame):
     head_books = data.head(10)
     print(head_books)
     head_books.to_csv('output/books_before_sort.csv', index=False)
-    data.sort_values(by='Title')
-    head_sorted = data.head(10)
+    data_sorted = data.sort_values(by='Title')
+    head_sorted = data_sorted.head(10)
     print(head_sorted)
     head_sorted.to_csv('output/books_after_sort.csv', index=False)
 
